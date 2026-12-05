@@ -14,13 +14,13 @@ class Solution {
                 if (Math.abs(ch - last) == 1 ||
                     Math.abs(ch - last) == 25) {
 
-                
+                    
                     stack.deleteCharAt(stack.length() - 1);
                     continue;
                 }
             }
 
-        
+            
             stack.append(ch);
         }
 
